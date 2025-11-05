@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        body{
+            color: white;
+            font-family: gilroy;
+            background: #000;
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+        }
+        .container .counter{
+            font-size: 60px;
+        }
+        .buttons .increment{
+            padding: 5px 10px;
+            background: green;
+            color: white;
+            font-size: xx-large;
+            cursor: pointer;
+        }
+        .buttons .decreament{
+            padding: 5px 10px;
+            background: red;
+            color: white;
+            font-size: xx-large;
+            cursor: pointer;
+        }
+        .bychange input{
+            width: 50px;
+            padding: 5px 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="counter">0</div>
+        <div class="buttons">
+            <button class="increment">+</button>
+            <button class="decreament">-</button>
+        </div>
+        <div class="bychange">
+            <span>increment/decrement By:</span><input type="number" value="1">
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

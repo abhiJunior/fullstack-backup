@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+    body{
+        color: white;
+        font-family: gilroy;
+        background-color: black;
+
+    }
+    .container .progress{
+        background: gray;
+        width: 90%;
+        height: 30px;
+        margin-top: 30px;
+        margin-left: 50px;
+    }
+    .progress .progress-bar{
+        /* width: 45%; */
+        
+        height: 100%;
+        background: blue;
+        
+    }
+    .buttons{
+        display: flex;
+        justify-content: center;
+        gap: 200px;
+        margin-top: 20px;
+    }
+    .button{
+        padding: 5px 10px;
+        cursor: pointer;
+        color: white;
+        background-color: crimson;
+    }
+
+</style>
+<body>
+    <div class="container">
+        <div class="progress">
+            <div class="progress-bar" style="width: 40%;">
+
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="button start">start</button>
+            <button class="button stop">stop</button>
+            <button class="button restart">restart</button>
+
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

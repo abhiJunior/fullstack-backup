@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <button type="button">Buy Now</button>
+    </div>
+    <script>
+        const buttonRef = document.querySelector("button");
+        let count = 0
+        delay = 3000
+        function throttle(fn,delay) {
+            let flag = true;
+            return function() {
+                if (flag){
+                    flag = false
+                    setTimeout(() => {
+                        fn()
+                        flag = true
+                    }, delay);
+                }
+            }
+        }
+        fn = ()=>{
+            count += 1
+            console.log(count)
+        }
+
+        const throttlefn = throttle(fn,delay)
+        
+        buttonRef.addEventListener("click",throttlefn)
+    </script>
+</body>
+</html>

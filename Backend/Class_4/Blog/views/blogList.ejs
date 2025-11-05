@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game of Thrones Blogs</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #111; color: #eee; }
+    .blog-container { display: flex; flex-wrap: wrap; gap: 20px; }
+    .blog-card {
+      background: #222; 
+      border-radius: 10px; 
+      width: 300px; 
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    }
+    .blog-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .blog-card h2 {
+      margin: 10px;
+      font-size: 20px;
+      color: #f39c12;
+    }
+    .blog-card p {
+      margin: 10px;
+      font-size: 14px;
+      color: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔥 Game of Thrones Blogs</h1>
+  <div class="blog-container">
+    <% blogs.forEach(blog => { %>
+      <div class="blog-card">
+        <img src="<%= blog.img %>" alt="<%= blog.title %>">
+        <h2>
+          <a href="/blogs/<%= blog.id %>">
+            <%= blog.title %>
+          </a>
+          
+        </h2>
+        <p><%= blog.description %></p>
+      </div>
+    <% }) %>
+  </div>
+</body>
+</html>

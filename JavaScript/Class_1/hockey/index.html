@@ -1,0 +1,2180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Hockey MP</title>
+  <meta content="The Official Website of Hockey Madhya Pradesh" name="description">
+  <meta content="Khelo India, India Ka Game, Hockey MP, Hockey India" name="keywords">
+<link rel="manifest" href="manifest.json">
+<meta name="full-screen" content="yes">
+<meta http-equiv='cache-control' content='no-cache'>
+<meta http-equiv='expires' content='0'>
+<meta http-equiv='pragma' content='no-cache'>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Your App Name">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="57x57" href="assets/img/favicon/57x57.png" />
+<link rel="apple-touch-icon" sizes="72x72" href="assets/img/favicon/72x72.png" />
+<link rel="apple-touch-icon" sizes="114x114" href="assets/img/favicon/114x114.png" />
+<link rel="apple-touch-icon" sizes="144x144" href="assets/img/favicon/144x144.png" />
+<link rel="apple-touch-icon" href="assets/img/favicon/92x92.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+  <!-- The core Firebase JS SDK is always required and must be listed first -->
+<script src="https://www.gstatic.com/firebasejs/7.20.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/7.20.0/firebase-messaging.js"></script>
+
+<!-- TODO: Add SDKs for Firebase products that you want to use
+     https://firebase.google.com/docs/web/setup#available-libraries -->
+<script src="https://www.gstatic.com/firebasejs/7.22.0/firebase-analytics.js"></script>
+  <!-- Favicons -->
+  <!--
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+-->
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Restaurantly - v2.0.0
+  * Template URL: https://bootstrapmade.com/restaurantly-restaurant-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <style>
+    .captchabox {display: inline-block !important;}
+    .refresh {
+      position: relative;
+      bottom: 12px;
+      width:20px;
+    }
+    .error {color: red;}
+
+ .social-media-icons ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.social-media-icons a { 
+  display: inline-block;
+  text-decoration: none;
+  padding: 3px;
+}
+
+.social-media-icons a:nth-child(1) i {
+  color: #d34836;
+}
+
+.social-media-icons a:nth-child(2) i {
+  color: #4099FF;
+}
+
+.social-media-icons a:nth-child(3) i {
+  color: #b31217;
+}
+
+.social-media-icons a:nth-child(4) i {
+  color: #FF6600;
+}
+
+.social-media-icons a i:hover{
+  color: black;
+}
+.responsive-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
+  </style>
+
+</head>
+
+<body>
+  <!-- ======= Top Bar ======= -->
+  <div id="topbar" class="d-flex align-items-center fixed-top">
+    <div class="container d-flex justify-content-between">
+      <div class="contact-info">
+        <i class="icofont-phone"></i> 0761-2403096
+        <span class="d-none d-lg-inline-block" style="margin-right: 20px"><i class="icofont-clock-time icofont-rotate-180"></i> Mon-Sat: 11:00 AM - 07:00 PM</span>
+        
+               <a href="https://www.youtube.com/channel/UClGkZhiFvlBPoXx8ugvAvGA"><i class="fa fa-youtube-square fa-2x"></i></a>
+               <a href="https://www.facebook.com/hockey.mp"><i class="fa fa-facebook-square fa-2x"></i></a>
+              <a href="https://twitter.com/HockeyMPZone"><i class="fa fa-twitter-square fa-2x"></i></a>
+             
+                           
+           
+               
+      </div>
+      <div class="languages" style="display: none;">
+        <ul>
+          <li>En</li>
+          <li><a href="#">De</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <h2><a href="#hero" style="font-weight: bolder;">HOCKEY MP</a></h2>
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+     <nav class="nav-menu d-none d-lg-block">
+        <ul>
+          <li class="active"><a href="#hero">Home</a></li>
+         <li class="drop-down"><a href="" onclick="return false;">About Us</a>
+            <ul>
+                  <li><a href="#accounts">Audited Accounts</a></li>
+                  <li><a href="#agm">Annual Report</a></li>
+                  <li><a href="#constitution">Constitution/Rules/Policies</a></li>
+                   <li><a href="#committee">Committee(s)</a></li>
+                  <li><a href="reports/registration.jpg" class="venobox" data-gall="gallery-item">Registration Certificate</a></li>
+                  <li><a href="#executive">Executive Board</a></li>
+                 
+              <li><a href="#registered_players">Coaches/Player/Supported Staff</a></li>
+                 
+                  <li><a href="#memberunits">Member Units Detail</a></li>
+                  <li><a href="#timeline">Our Achievements</a></li>
+                  
+           
+            </ul>
+          </li>
+           <li class="drop-down"><a href="" onclick="return false;">State Team</a>
+            <ul>
+             <li><a href="#">Men's Team</a></li>
+                  <li><a href="#">Women's Team</a></li>
+                  <li><a href="#">Junior Men's Team</a></li>
+                  <li><a href="#">Junior Women's Team</a></li>
+            </ul>
+          </li>
+          <li class="drop-down"><a href="" onclick="return false;">Media</a>
+            <ul>
+             <li><a href="#newspaper">Newspaper</a></li>
+                  <li><a href="#">Media Highlights</a></li>
+                  <li class="drop-down"><a href="#" onclick="return false;">Gallery</a>
+                <ul>
+                  <li><a href="#gallery">Photos</a></li>
+                  <li><a href="#videos">Videos</a></li>
+                  
+                </ul>
+              </li>
+                
+            </ul>
+          </li>
+          <li><a href="#menu">Events</a></li>
+          <!--
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">PricinSelection trials of Hockey Madhya Pradesh Junior Men Team 2021- Documents Requirementg</a></li>
+          <li><a href="#team">Team</a></li>
+          <li class="drop-down"><a href="">Drop Down</a>
+            <ul>
+              <li><a href="#">Drop Down 1</a></li>
+              <li class="drop-down"><a href="#">Deep Drop Down</a>
+                <ul>
+                  <li><a href="#">Deep Drop Down 1</a></li>
+                  <li><a href="#">Deep Drop Down 2</a></li>
+                  <li><a href="#">Deep Drop Down 3</a></li>
+                  <li><a href="#">Deep Drop Down 4</a></li>
+                  <li><a href="#">Deep Drop Down 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Drop Down 2</a></li>
+              <li><a href="#">Drop Down 3</a></li>
+              <li><a href="#">Drop Down 4</a></li>
+            </ul>
+          </li>
+        -->
+          <li><a href="#contact">Contact Us</a></li>
+          <li class="drop-down"><a href="" onclick="return false;">Imp. Links</a>
+            <ul>
+                  <li><a href="http://hockeyindia.org/" target="_blank">Hockey India</a></li>
+                  <li><a href="https:muportal.hockeyindia.org/coach_registration" target="_blank">Coach Registration</a></li>
+                  <li><a href="http://muportal.hockeyindia.org/pre_official_registration" target="_blank">Technical Officials Registration</a></li>   
+                   <li><a href="http://www.hockeyindia.org/technical/rules-and-regulations" target="_blank">FIH Rules/Regulations</a></li>                 
+            </ul>
+          </li>
+            <li><a href="#admin">Admin</a></li>
+
+        </ul>
+      </nav><!-- .nav-menu -->
+
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex align-items-center" style="height: 100vh">
+    <div class="container position-relative text-center text-lg-start" data-aos="zoom-in" data-aos-delay="100">
+      <div class="row">
+        <div class="col-lg-8">
+          <h1>Welcome to <span>Hockey MP</span></h1>
+          <h2>Officials of Hockey MP</h2>
+
+          <div class="btns">
+            <a href="#menu" class="btn-menu animated fadeInUp scrollto">Events</a>
+            <a href="#book-a-table" class="btn-book animated fadeInUp scrollto" style="display: none;">Events</a>
+          </div>
+        </div>
+        <div class="col-lg-4 d-flex align-items-center justify-content-center" data-aos="zoom-in" data-aos-delay="200">
+          <a href="https://www.youtube.com/watch?v=1s0-0H4yW-w" class="venobox play-btn" data-vbtype="video" data-autoplay="true"></a>
+        </div>
+
+      </div>
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= About Section ======= -->
+    <section id="constitution" class="about" style="height: 100vh">
+      <div class="container" data-aos="fade-up">
+
+        <div class="row">
+       
+   
+          <div class="col-lg-4">
+            <h4>Constitution</h4>
+            <ul style="list-style-type:none">
+              <li><i class="icofont-check-circled"></i>The Association shall be called "Hockey Madhya Pradesh"</li>
+              <li><i class="icofont-check-circled"></i>The Head Quarters of Hockey Madhya Pradesh is at Jabalpur (M.P)</li>
+              <li><i class="icofont-check-circled"></i> The constitution of Hockey Madhya Pradesh, <a href="reports/constitution.pdf"><span style="font-style:italic; ">click here</span></a>.</li>
+               
+            </ul>
+           
+          </div>
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="about-img">
+              <img src="assets/img/about.jpg" alt="">
+            </div>
+          </div>
+            <div class="col-lg-4">
+            <h4>Rules/Policies</h4>
+            <ul style="list-style-type:none">
+               <li><i class="icofont-check-circled"></i>Code of Conduct for Players,Coaches & Support Staff, <a href="https://www.hockeyindia.org/static-assets/waf-images/uploadfile/31/40/20/ae621fbc-489b-4945-877e-93b823bf63de.pdf"><span style="font-style:italic; ">click here</span></a>.</li>
+                <li><i class="icofont-check-circled"></i>Code of Conduct for Technical Officials, <a href="https://www.hockeyindia.org/static-assets/waf-images/UploadFile/9b/9a/59/16bc547c-915d-458f-a541-f40cc66ded6d.pdf"><span style="font-style:italic; ">click here</span></a>.</li>
+                 <li><i class="icofont-check-circled"></i>Sexual Harassment Policy, <a href="https://www.hockeyindia.org/static-assets/waf-images/UploadFile/cf/23/9b/b781af07-1f24-4a4f-b428-fcceee8c421e.pdf"><span style="font-style:italic; ">click here</span></a>.</li>
+                   <li><i class="icofont-check-circled"></i>Anti Racism Policy, <a href="https://www.hockeyindia.org/static-assets/waf-images/UploadFile/27/2c/eb/8c223bbe-1bf8-4d52-82b5-f67d150eccad.pdf"><span style="font-style:italic; ">click here</span></a>.</li>
+                    <li><i class="icofont-check-circled"></i>Anti Corruption Policy, <a href="https://www.hockeyindia.org/static-assets/waf-images/UploadFile/01/21/b1/8a8133c4-8244-4d14-92dd-483604c2211c.pdf"><span style="font-style:italic; ">click here</span></a>.</li>
+            </ul>
+           
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End About Section -->
+
+    <section id="committee" class="specials" style="height: 100vh">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+         
+          <p>Hockey MP, Committees</p>
+        </div>
+
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#tab-1">Affiliation Committee</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link show" data-bs-toggle="tab" href="#tab-2">Constitution Committee</a>
+              </li>
+               <li class="nav-item">
+                <a class="nav-link show" data-bs-toggle="tab" href="#tab-3">Sexual Harassment Committee</a>
+              </li>
+               <li class="nav-item">
+                <a class="nav-link show" data-bs-toggle="tab" href="#tab-4">Coaching Committee</a>
+              </li>
+               <li class="nav-item">
+                <a class="nav-link show" data-bs-toggle="tab" href="#tab-5">Masters Committee</a>
+              </li>
+               <li class="nav-item">
+                <a class="nav-link show" data-bs-toggle="tab" href="#tab-6">Selection Committee</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="tab-1">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Members</h3>
+                    <p class="font-italic">Mr.Vijay Vermabr <br>
+Mr.Lalit Nayak <br>
+Mr.Jagendra Singh <br>
+Discipline committee <br>
+Mr.Nitin Dhimole <br>
+Mr.Ajay Tandon <br>
+Mr.Deepak James</p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                  <div class="tab-pane show" id="tab-2">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Members</h3>
+                    <p class="font-italic">Dr.Avinash Sidhu <br>
+                    Mr.Vijay Verma <br>
+                    Mr.Arun Singh
+                    </p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                   <div class="tab-pane show" id="tab-3">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Members</h3>
+                    <p class="font-italic">Mr.Nitin Dhimole <br>
+Dr.Avinash Sidhu <br>
+Mr. Ajay Singh 
+                    </p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                   <div class="tab-pane show" id="tab-4">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Members</h3>
+                    <p class="font-italic">Mr.Mir Ranjan Negi <br>
+Dr.Avinash Sidhu <br>
+Mr.D L. Gour
+                    </p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                      <div class="tab-pane show" id="tab-5">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Members</h3>
+                    <p class="font-italic">Dr.Avinash Sidhu - Chairman <br>
+Mr. Mir Ranjan Negi- Member <br>
+Mr.Vijay Verma - Member <br>
+Mr.Lalit Nayak- Member <br>
+Mr.Deepak James - Member <br>
+Smt.Maqsooda Mirza- Member <br>
+Mr.Lok Bahadur - Convener
+                    </p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                     <div class="tab-pane show" id="tab-6">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Members</h3>
+                    <p class="font-italic">Dr.Avinash Sidhu <br>
+Mr.Mir Ranjan Negi <br>
+Mr.Vijay Verma <br>
+Mr.Lalit Nayak <br>
+Mr.Deepak James <br>
+Mr.Jagendra Singh <br>
+Mr.Imran Khan <br>
+Miss Raina Yadav <br>
+Mrs. Saroj Singh Rajput <br>
+Mr.Praveen Kumar Yadav
+                    </p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Specials Section -->
+
+      <!-- ======= About Section ======= -->
+    <section id="memberunits" class="about" style="height:100vh">
+      <div class="container" data-aos="fade-up">
+
+        <div class="row">
+           <div class="col-lg-6">
+            <h3>Member Units (District-Wise)</h3>
+            <ul style="list-style-type:none">
+             
+              <li><i class="icofont-check-circled"></i> The details of Member Units(District-wise) is available <a href="reports/districtmembers.png" class="venobox" data-gall="gallery-item"><span style="font-style:italic;display: block ">click or tap to view details</span></a>
+              </li>
+            </ul>
+           
+          </div>
+          <div class="col-lg-6 " data-aos="zoom-in" data-aos-delay="100">
+            <div class="about-img">
+              <img src="assets/img/about.jpg" alt="">
+            </div>
+          </div>
+         
+        </div>
+
+      </div>
+    </section><!-- End About Section -->
+    <section id="timeline" class="about" style="height:100vh">
+      <div class="container-fluid" data-aos="fade-up">
+
+      <object data="timeline/index.html" type="text/html" style="min-height:100vh;width:100%"></object>
+      </div>
+    </section><!-- End About Section -->
+
+    <!-- ======= Why Us Section ======= -->
+    <section id="why-us" class="why-us" style="display: none;">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Why Us</h2>
+          <p>Why Choose Our Restaurant</p>
+        </div>
+
+        <div class="row">
+
+          <div class="col-lg-4">
+            <div class="box" data-aos="zoom-in" data-aos-delay="100">
+              <span>01</span>
+              <h4></h4>
+              <p></p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="box" data-aos="zoom-in" data-aos-delay="200">
+              <span>02</span>
+              <h4>Repellat Nihil</h4>
+              <p>Dolorem est fugiat occaecati voluptate velit esse. Dicta veritatis dolor quod et vel dire leno para dest</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="box" data-aos="zoom-in" data-aos-delay="300">
+              <span>03</span>
+              <h4> Ad ad velit qui</h4>
+              <p>Molestiae officiis omnis illo asperiores. Aut doloribus vitae sunt debitis quo vel nam quis</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Why Us Section -->
+
+    <!-- ======= Menu Section ======= -->
+    <section id="menu" class="menu section-bg" style="height: 100%">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Hockey MP</h2>
+          <p>Events Dashboard</p>
+        </div>
+
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-12 d-flex justify-content-center">
+            <ul id="menu-flters">
+            <li data-filter=".filter-salads"><i class="fa fa-arrow-down" aria-hidden="true"></i><i class="fa fa-arrow-down" aria-hidden="true"></i><i class="fa fa-arrow-down" aria-hidden="true"></i></li>
+            <li data-filter=".filter-starters" style="display:none">Coaching/Trials</li>
+            <li data-filter=".filter-specialty" style="display:none">National Level</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row menu-container" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Sub Junior Women team for 15<sup>th</sup> Hockey India Sub Junior Women National Hockey Championship 2025 which is being organised in Ranchi (Jharkhand).</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sub_junior_women_2025.jpeg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Sub Junior Men team for 15<sup>th</sup> Hockey India Sub Junior Men National Hockey Championship 2025 which is being organised in Chennai.</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sub_junior_men_2025.jpeg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Men State Hockey Championship Sagar 2025. (Entry confirmation)</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/senior_men_sagar_2025.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Women State Hockey Championship 2025</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sen_wo_cham_2025.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+               <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Annual General Meeting of  Hockey Madhya Pradesh was duly concluded on 22<sup>nd</sup> September 2024</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/agm2024.png" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+              <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">14<sup>th</sup> Hockey India Sub Junior Men National Hockey championship 2024, Chandigarh - Selection</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sub_jun_14_selection.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+                <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Junior Women for 14<sup>th</sup> Hockey India Junior Women National Hockey Championship 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/women_jun_14th.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+                <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Sub Junior Women for 14<sup>th</sup> Hockey India Sub Junior Women National Hockey Championship 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/women_sub_jun_14th.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+                <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Notice for the Annual General Meeting of Hockey Madhya Pradesh will be held on 22.09.2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/agm2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Final Selection of Hockey Madhya Pradesh Junior Men for 14<sup>th</sup> Hockey India Junior Men National Hockey Championship 2024,which will be held at Jalandhar (Punjab) from 7<sup>th</sup> Sept. 2024 to 17<sup>th</sup> Sept. 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/junior_men_14_2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Junior Men for 14<sup>th</sup> Hockey India Junior Men National Hockey Championship 2024,which will be held at Jalandhar (Punjab) from 7<sup>th</sup> Sept. 2024 to 17<sup>th</sup> Sept. 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sel_trial_jm_2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Junior Men Team for 2<sup>nd</sup> Hockey India West Zone Hockey Championship, which will be held at Rajnandgaon from 21<sup>st</sup> July to 28<sup>th</sup> July 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/junior_men_2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Junior Women Team for 2<sup>nd</sup> Hockey India West Zone Hockey Championship, which will be held at Rajnandgaon from 21<sup>st</sup> July to 28<sup>th</sup> July 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/junior_women_2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Sub Junior Men Team for 2<sup>nd</sup> Hockey India West Zone Hockey Championship, which will be held at Surat (Gujarat) from 23<sup>rd</sup> July to 30<sup>th</sup> July 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/subjunior_men_2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Sub Junior Women Team for 2<sup>nd</sup> Hockey India West Zone Hockey Championship, which will be held at Surat (Gujarat) from 23<sup>rd</sup> July to 30<sup>th</sup> July 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/subjunior_women_2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Junior Women Team for 6<sup>th</sup> khelo India youth games (U-18) 2023, which will be held at Chennai from 21<sup>st</sup> January to 27<sup>th</sup> January 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/khelo2023_women.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection trials of Hockey Madhya Pradesh Junior Men Team for 6<sup>th</sup> khelo India youth games (U-18) 2023, which will be held at Chennai from 21<sup>st</sup> January to 27<sup>th</sup> January 2024.
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/khelo2023_men.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Men State Hockey Championship 2024 to be held in Itarsi (Hoshangabad) from 4<sup>th</sup> January 2024</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/statemen2024.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Hockey Madhya Pradesh Junior Men has won the Gold medal in the 13<sup>th</sup> Hockey India Junior Men National Hockey Championship which was conducted in Rourkela from 12<sup>th</sup> June to 22<sup>nd</sup> June 2023</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/juniormen2023.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Trials of Junior Women for 13<sup>th</sup> Hockey India Junior Women National Championship 2023, which is going to be held at Rourkela</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sel_tri_ju_women_2023_rourkela.png" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Trials of Junior Men for 13<sup>th</sup> Hockey India Junior Men National Championship 2023, which is going to be held at Rourkela</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/sel_trials_jun_men.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Trials of Sub Junior Men for 13th Hockey India Sub Junior Men National Championship 2023, which is going to be held at Rourkela</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/select_trial_men_rourkela.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Trials of Sub Junior Women for 13th Hockey India Sub Junior Women National Championship 2023, which is going to be held at Rourkela</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/select_trial_women_rourkela.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Men State Hockey Championship of Hockey MP 2022-2023</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/notice22_23.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Selection Trials for (under 18) Men/Women Hockey madhya Pradesh Teams for Qualifier's Khelo India Youth Games 2022 (U-18) Men/Women</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/select_trial_18.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Senior Women State Hockey Championship 2022 from 7<sup>th</sup> Dec 2022 at Balaghat (M.P)</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/senior_balabhat.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>  
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">National Games 2022 - Women's Hockey won Bronze Medal</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/ng2022_bronze.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Annual General and Election Meeting 2022 of Hockey Madhya Pradesh</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/agm2022_results.png" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+           <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false" style="text-align:justify">Coaching Camp/Final Selection of Senior Women Madhya Pradesh Hockey team for 36<sup>th</sup> National Games 2022 at Gujrat, India</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/finalselect.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Form 4, List of Validly Nominated Candidates for the Election of Hockey MP 2022</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/finallist.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Form-3 ,List of Nominated Candidates for the Election of Hockey MP 2022</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/form3.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+           <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Appointment of Returning Officer for the AGM/Election of Hockey MP 2022</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/ro_appoint.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">List of Electoral College for Election of Office Bearers and Members of Executive Board 2022</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/electoralcollege_1.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+           <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Election Program of Office Bearers and Members of Executive Board 2022</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/election_2022_1.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+           <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Notice for Annual General Meeting of Hockey Madhya Pradesh to be held on 08<sup>th</sup> Sep 2022</a>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/Revised_AGM_2022.jpg" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Coaching Camp/Final Selection of Junior Men Hockey Madhya Pradesh 2021 at Betul(M.P) from 02/12/2021 to 10/12/2021</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/jm2021.pdf" >Click to view...</a>
+            </div>
+          </div>
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Junior Women Hockey Team selected for National Hockey championship Simdega and Jhansi 2021.</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/jwht.png" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Senior Women Hockey Team selected for National Hockey championship Simdega and Jhansi 2021.</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/swht.png" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+             <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Senior Women and Junior Women players Coaching Camp from 13th October at Damoh M.P</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/news.png" class="venobox" data-gall="gallery-item" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Senior Women and Junior Women players selected for coaching camp/final selection of Hockey Madhya Pradesh Women's teams</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/selection_damoh.pdf" >Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Selection trials of Hockey Madhya Pradesh Junior Men Team 2021- Documents Requirement</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/select_trials_2021.png" class="venobox" data-gall="gallery-item">Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Selection trials of Junior Men Hockey Madhya Pradesh for National Championship to be organised in coming Oct' 2021 at Telangana.</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/select_trial_2021_men.jpg" class="venobox" data-gall="gallery-item">Click to view...</a>
+            </div>
+          </div>
+
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Olympic Day celebration,2021 to be observed on 23<sup>rd</sup> June 2021</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/olympicday.png" class="venobox" data-gall="gallery-item">Click to view...</a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+           
+            <div class="menu-content">
+              <a href="#" onclick="return false">Selection of Junior Women Hockey Madhya Pradesh team will be held in Ranital Stadium Jabalpur from 19/03/21 to 21/03/21.</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/jwhockeymp.pdf">Click to view...</a>
+            </div>
+          </div>
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Selection trials of the Hockey Madhya Pradesh Sub Junior Men will be conducted in Ranital Stadium Jabalpur  from 6/3/21 to 8/3/21.For more details Contact no. 9165232786 7879168489</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/selectiontrialsjabalpur.pdf">Click to view...</a>
+            </div>
+          </div>
+
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Senior Women State Hockey Championship 2021 Fixture. </a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/SeniorWomen2021Fixture.pdf">Click to view...</a>
+            </div>
+          </div>
+            <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">Senior Men  State Hockey  Championship 2021 Fixture. </a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              <a href="reports/SeniorMen2021Fixture.pdf">Click to view...</a>
+            </div>
+          </div>
+          <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">State Men's Hockey Championship 2021 </a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Senior State Men Hockey Championship will be organized in Itarsi(Hoshangabad) from 14/02/2021 to 21/02/2021
+            </div>
+          </div>
+
+        <div class="col-lg-6 menu-item filter-salads">
+            <img src="assets/img/mono.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="#" onclick="return false">State Women's Hockey Championship 2021 </a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Senior State Women Hockey Championship will be organized in Damoh from the Last week of Feb. 2021
+            </div>
+          </div>
+          
+       
+        </div>
+
+      </div>
+    </section><!-- End Menu Section -->
+ <!-- ======= Specials Section ======= -->
+    <section id="agm" class="specials" style="height: 100vh">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+         
+          <p>Annual General Meeting</p>
+        </div>
+
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#tab-1">Financial Year 2017-18</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="tab-1">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/AGM_2018.pdf">Financial Year 2017-18</a></p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Specials Section -->
+
+    <section id="registered_players" class="specials" style="height: 100vh">
+        <div class="container" data-aos="fade-up">
+
+        <div class="row">
+         
+          <div class="col-lg-12">
+            <h3>Registered Coaches/Players/Supported Staff</h3>
+          The details of the Coaches/ Players / Supported Staff is given below. <br><br><a href="reports/reg_coaches1.png" class="venobox" data-gall="gallery-item"><span style="font-style:italic;display: block ">Registered Coaches</span></a>
+              <a href="reports/reg_players11.pdf"><span style="font-style:italic;display: block ">Registered Players</span></a>
+            <a href="reports/reg_supported_staff.png" class="venobox" data-gall="gallery-item"><span style="font-style:italic;display: block ">Registered Supported Staff</span></a>
+            
+           
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Specials Section -->
+    <!-- ======= Specials Section ======= -->
+    <section id="accounts" class="specials" style="height: 100vh">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+         
+          <p>Audited Accounts</p>
+        </div>
+
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#tab-7777">Financial Year 2022-23</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link  show" data-bs-toggle="tab" href="#tab-6666">Financial Year 2021-22</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link  show" data-bs-toggle="tab" href="#tab-5555">Financial Year 2020-21</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link  show" data-bs-toggle="tab" href="#tab-1111">Financial Year 2019-20</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-2222">Financial Year 2018-19</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-3333">Financial Year 2017-18</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-4444">Financial Year 2016-17</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane  show" id="tab-1111">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a download="/reports/2019_20.pdf" href="reports/2019_20.pdf">Financial Year 2019-20</a></p>
+                   
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-2222">
+                   <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/2018_19.pdf">Financial Year 2018-19</a></p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-3333">
+                  <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/2017_18.pdf">Financial Year 2017-18</a></p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-4444">
+                 <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/2016_17.pdf">Financial Year 2016-17</a></p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                 <div class="tab-pane" id="tab-5555">
+                   <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/audit2020_21.pdf">Financial Year 2020-21</a></p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                  <div class="tab-pane" id="tab-6666">
+                   <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/audit2021_22.pdf">Financial Year 2021-22</a></p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+                  <div class="tab-pane active" id="tab-7777">
+                   <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Download the Report </h3>
+                    <p class="font-italic"> <a href="reports/audit2022_23.pdf">Financial Year 2022-23</a></p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Specials Section -->
+
+    <!-- ======= Events Section ======= -->
+    <section id="events" class="events" style="display: none;">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Events</h2>
+          <p>Organize Your Events in our Restaurant</p>
+        </div>
+
+        <div class="owl-carousel events-carousel" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="row event-item">
+            <div class="col-lg-6">
+              <img src="assets/img/event-birthday.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="col-lg-6 pt-4 pt-lg-0 content">
+              <h3>Birthday Parties</h3>
+              <div class="price">
+                <p><span>$189</span></p>
+              </div>
+              <p class="font-italic">
+                The Official Website of Hockey Madhya Pradesh
+              </p>
+              <ul>
+                <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                <li><i class="icofont-check-circled"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+              </ul>
+              <p>
+                Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur
+              </p>
+            </div>
+          </div>
+
+          <div class="row event-item">
+            <div class="col-lg-6">
+              <img src="assets/img/event-private.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="col-lg-6 pt-4 pt-lg-0 content">
+              <h3>Private Parties</h3>
+              <div class="price">
+                <p><span>$290</span></p>
+              </div>
+              <p class="font-italic">
+                The Official Website of Hockey Madhya Pradesh
+              </p>
+              <ul>
+                <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                <li><i class="icofont-check-circled"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+              </ul>
+              <p>
+                Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur
+              </p>
+            </div>
+          </div>
+
+          <div class="row event-item">
+            <div class="col-lg-6">
+              <img src="assets/img/event-custom.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="col-lg-6 pt-4 pt-lg-0 content">
+              <h3>Custom Parties</h3>
+              <div class="price">
+                <p><span>$99</span></p>
+              </div>
+              <p class="font-italic">
+                The Official Website of Hockey Madhya Pradesh
+              </p>
+              <ul>
+                <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                <li><i class="icofont-check-circled"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+              </ul>
+              <p>
+                Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Events Section -->
+
+    <!-- ======= Book A Table Section ======= -->
+    <section id="admin" class="book-a-table" style="height: 100vh">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Login to</h2>
+          <p>Admin</p>
+        </div>
+
+        <form action="" id="validateForm" method="post" role="form" class="php-email-form" data-aos="fade-up" data-aos-delay="100">
+          <div class="row">
+            <div class="col-lg-4 col-md-4 form-group">
+              <input type="text" name="name" class="form-control" id="name" placeholder="Admin name">
+              
+            </div>
+            <div class="col-lg-4 col-md-4 form-group mt-3 mt-md-0">
+              <input type="password" class="form-control" name="pwd" id="pwd" placeholder="Admin Password"   >
+              
+            </div>
+             <div class="col-lg-12 col-md-12 form-group mt-3 mt-md-0">
+            <div class="captcha_div">
+                  <span class="captchabox"><img src="captcha.png"></span>
+                  <img src="refresh.png" class="refresh" width="80px">
+                </div>
+                <input type="text" name="captcha" id="captcha" value="" class="form-control" style="width: 100px;margin-top: 10px">
+            </div>
+             <div class="col-lg-4 col-md-4 form-group mt-3 mt-md-0">
+              <div class="text-center"><button type="submit"  id="submit_btn">Login</button></div>
+            </div>
+          <div class="mb-3">
+            <div class="loading">Loading</div>
+            <div class="error-message"></div>
+            <div class="sent-message">Your booking request was sent. We will call back or send an Email to confirm your reservation. Thank you!</div>
+          </div>
+         
+        </form>
+
+      </div>
+    </section><!-- End Book A Table Section -->
+
+    <!-- ======= Testimonials Section ======= -->
+    <!--
+    <section id="testimonials" class="testimonials section-bg" style="height: 100vh" style="display: none;">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Testimonials</h2>
+          <p>What they're saying about us</p>
+        </div>
+
+        <div class="owl-carousel testimonials-carousel" data-aos="zoom-in" data-aos-delay="100">
+
+          <div class="testimonial-item">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+            <h3>Saul Goodman</h3>
+            <h4>Ceo &amp; Founder</h4>
+          </div>
+
+          <div class="testimonial-item">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+            <h3>Sara Wilsson</h3>
+            <h4>Designer</h4>
+          </div>
+
+          <div class="testimonial-item">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+            <h3>Jena Karlis</h3>
+            <h4>Store Owner</h4>
+          </div>
+
+          <div class="testimonial-item">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+            <h3>Matt Brandon</h3>
+            <h4>Freelancer</h4>
+          </div>
+
+          <div class="testimonial-item">
+            <p>
+              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+              Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
+              <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+            </p>
+            <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+            <h3>John Larson</h3>
+            <h4>Entrepreneur</h4>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+-->
+  
+    <!-- ======= Gallery Section ======= -->
+    <section id="gallery" class="gallery" style="height:100%;padding: 10px 0px !important">
+
+        <div class="container" data-aos="fade-up">
+          <div class="section-title">   
+          <p style="font-size: 20px">Hockey Madhya Pradesh won the Grand Finale match by beating  Haryana 1-0 and received the Gold medal of National hockey championship held at Jhansi Uttar Pradesh </p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5);text-align:justify;">For above great victory of Hockey Madhya Pradesh team have received many congratulations by Smt Yashodhara Scindia Cabinet Minister MP Government,Mr.Jayant Malaiya Ex Cabinet Minister MP Government ,Mr.Lakhan Ghanghoria Ex Cabinet Minister MP Government,Mr.Ravi Gupta Director sports and youth welfare MP Government, Ajay Tandon MLA, Dr.Ajay Lal,Mr.Digvijay Singh Secretary MPOA,Dr.Avinash Sidhu,Lok Bahadur General Secretary Hockey Madhya Pradesh , Vijay Verma D LGour, Lalit Nayak Treasurer,Jagendra  Singh, Prashant Mishra,Suresh Mehta,Shiv Das Verma, Arun Singh Kiledar,Arun Yadav, Ravi Shukla,DS Bharti, Paramjeet Singh, Vandana Uikey, Raina Yadav, Saroj Singh Rajput,Rajesh Saloman, Praveen Kumar Yadav, Mainuddin,and others.</p>
+           <a href="gallery.php?gallery=gallery14&heading=Hockey Madhya Pradesh won the Grand Finale match by beating  Haryana 1-0 and received the Gold medal of National hockey championship held at Jhansi Uttar Pradesh&subheading=For above great victory of Hockey Madhya Pradesh team have received many congratulations by Smt Yashodhara Scindia Cabinet Minister MP Government,Mr.Jayant Malaiya Ex Cabinet Minister MP Government ,Mr.Lakhan Ghanghoria Ex Cabinet Minister MP Government,Mr.Ravi Gupta Director sports and youth welfare MP Government, Ajay Tandon MLA, Dr.Ajay Lal,Mr.Digvijay Singh Secretary MPOA,Dr.Avinash Sidhu,Lok Bahadur General Secretary Hockey Madhya Pradesh , Vijay Verma D LGour, Lalit Nayak Treasurer,Jagendra  Singh, Prashant Mishra,Suresh Mehta,Shiv Das Verma, Arun Singh Kiledar,Arun Yadav, Ravi Shukla,DS Bharti, Paramjeet Singh, Vandana Uikey, Raina Yadav, Saroj Singh Rajput,Rajesh Saloman, Praveen Kumar Yadav, Mainuddin,and others." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+         <div class="section-title">   
+          <p style="font-size: 20px">Senior, Junior women Coaching Camp successfully completed and both teams names are declared for the National Hockey championship Simdega and Jhansi 2021.</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5);text-align:justify;">Coaching camp of Senior Women and Junior Women Hockey Madhya Pradesh Teams have been successfully completed at  Damoh from 13 Oct'21 to 18 Oct'21 in the presence of Mr.Jayant Malaiya Ex Cabinet Minister MP,  Govt,Patron Hockey Madhya Pradesh Mr.Ajay Tandon MLA , Vice President Hockey Madhya Pradesh, Dr Ajay Lal Director Aadharshila Institute Damoh, Lok Bahadur General Secretary Hockey Madhya Pradesh ,Lalit Nayak Treasurer, Jagendra Singh Tomar Joint Secretary Hockey Madhya Pradesh and others.In this occasion Mr Jayant Malaiya Ex Cabinet Minister MP,Mr.Ajay Tandon MLA,Dr.Ajay Lal were Honoured by Lok Bahadur General Secretary Hockey Madhya Pradesh and track shoots  were provided to all the players.Miss Vandana Uikey Coach, Praveen Kumar Yadav, Miss Raina Yadav Coach, Miss Saroj Singh Rajput coach also were honoured by the chief guest</p>
+           <a href="gallery.php?gallery=gallery13&heading=Senior, Junior women Coaching Camp successfully completed and both teams names are declared for the National Hockey championship Simdega and Jhansi 2021.&subheading=Coaching camp of Senior Women and Junior Women Hockey Madhya Pradesh Teams have been successfully completed at  Damoh from 13 Oct'21 to 18 Oct'21 in the presence of Mr.Jayant Malaiya Ex Cabinet Minister MP,  Govt,Patron Hockey Madhya Pradesh Mr.Ajay Tandon MLA , Vice President Hockey Madhya Pradesh, Dr Ajay Lal Director Aadharshila Institute Damoh, Lok Bahadur General Secretary Hockey Madhya Pradesh ,Lalit Nayak Treasurer, Jagendra Singh Tomar Joint Secretary Hockey Madhya Pradesh and others.In this occasion Mr Jayant Malaiya Ex Cabinet Minister MP,Mr.Ajay Tandon MLA,Dr.Ajay Lal were Honoured by Lok Bahadur General Secretary Hockey Madhya Pradesh and track shoots  were provided to all the players.Miss Vandana Uikey Coach, Praveen Kumar Yadav, Miss Raina Yadav Coach, Miss Saroj Singh Rajput coach also were honoured by the chief guest" class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+         <div class="section-title">   
+          <p style="font-size: 20px">Honour of Dr.Narinder Dhruv Batra- President International Hockey Federation and president Indian Olympic Association , Member International Olympic Committee</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5);text-align:justify;">The Visit of Dr.Narinder Dhruv Batra at Bhopal,Madhya Pradesh was duly honoured by Hockey Madhya Pradesh by Mr.Ramesh Mandola-MLA and  President,Mr.Digvijay Singh- Secretary,MPOA,Mr.Nitin Dhimole - President and Lok Bahadur -General Secretary, Hockey Madhya Pradesh and others officials.During this occasion Dr. Narinder Dhruv Batra expressed his views and gave his invaluable guidance and advise.All the officials of Hockey Madhya Pradesh were also honoured by him with the momentos.</p>
+           <a href="gallery.php?gallery=gallery12&heading=Honour of Dr.Narinder Dhruv Batra- President International Hockey Federation and president Indian Olympic Association , Member International Olympic Committee&subheading=The Visit of Dr.Narinder Dhruv Batra at Bhopal,Madhya Pradesh was duly honoured by Hockey Madhya Pradesh by Mr.Ramesh Mandola-MLA and  President,Mr.Digvijay Singh-Secretary,MPOA,Mr.Nitin Dhimole - President and Lok Bahadur -General Secretary, Hockey Madhya Pradesh and others officials.During this occasion Dr. Narinder Dhruv Batra expressed his views and gave his invaluable guidance and advise. All the officials of Hockey Madhya Pradesh were also honoured by him with the momentos." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+        <div class="section-title">   
+          <p style="font-size: 20px">Selection trials of Junior Men Hockey Madhya Pradesh team in Betul(M.P) from 19/9/2021 to 21/9/2021</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5);text-align:justify;">Selection trials of Junior Men Hockey Madhya Pradesh team has been Successfully organized in Betul from 19/9/2021 to 21/9/2021 with the Support of Mr.Arun singh Kiledar-Vice president, Mr.Jagendra Singh Tomar- Secretary,Hockey Betul and all officials of Hockey Betul in the presence of Selection committee Hockey Madhya Pradesh.During this trials players were selected for the coaching camp and final selection of Hockey Madhya Pradesh team was done.
+Coaching camp and final selection will be conducted on due course  as per the National schedule of Junior Men National championship.</p>
+           <a href="gallery.php?gallery=gallery11&heading=Selection trials of Junior Men Hockey Madhya Pradesh team has been Successfully organized in Betul from 19/9/2021 to 21/9/2021&subheading=Selection trials of Junior Men Hockey Madhya Pradesh team has been Successfully organized in Betul from 19/9/2021 to 21/9/2021 with the Support of Mr.Arun singh Kiledar-Vice president, Mr.Jagendra Singh Tomar- Secretary,Hockey Betul and all officials of Hockey Betul in the presence of Selection committee Hockey Madhya Pradesh.During this trials players were selected for the coaching camp and final selection of Hockey Madhya Pradesh team was done.Coaching camp and final selection will be conducted on due course  as per the National schedule of Junior Men National championship." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+         <div class="section-title">   
+          <p style="font-size: 20px">Hockey Rewa President Shri Pradeep Singh was honoured with Hockey India momento.</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5);text-align:justify;">Hockey Rewa President and Senior B.J.P leader,Shri Pradeep Singh was honoured with Hockey India momento by the Mr. Lok Bahadur,General Secratery of Hockey Madhya Pradesh. During the event a circumstatial discussion was done to raise the level of hockey rewa.During the event National Coach Ms. Raina Yadav , Praveen Yadav, Pradatt Yadav presence were appreciated.  </p>
+           <a href="assets/img/gallery10/gallery-1.jpg" data-gall="gallery-item" class="venobox btn btn-danger btn-sm">Click to View</a>
+        </div>
+         <div class="section-title">   
+          <p style="font-size: 20px">राष्ट्रीय खेल दिवस एवं सम्मान समारोह 2021 ,दिनाँक :23/8/21</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5);text-align: justify;">हॉकी म. प्र. के तत्वधान में आयोजित राष्ट्रीय खेल दिवस एवं जबलपुर के वरिष्ठ हॉकी खिलाड़ियों का सम्मान समारोह माननीय श्री राकेश सिंह सांसद जबलपुर के मुख्य आतिथ्य एवं श्री दिग्विजय सिंह, सचिव म. प्र.ओलंपिक संघ की अध्यक्षता, एवम् श्री नितिन ढीमोले, अध्यक्ष हॉकी म. प्र.के विशेष आतिथ्य में संपन्न हुआ।</p>
+           <div class="content" style="text-align: justify;" >कार्यक्रम के आरंभ में समस्त आमंत्रित अतिथियों द्वारा "ध्यानचंद जी" की छायाप्रति पर माल्यार्पण एवं पुष्प अर्पित कर विनम्र श्रद्धांजलि दी l आज संघ द्वारा ओलंपियन श्री राजिन्द्र सिंह,श्री समीर दाद, एवं सुश्री वंदना उइके कोच भारतीय महिला हॉकी टीम को शाल एवं स्मृतिचिन्ह देकर सम्मानित किया गया सायंकालीन कार्यक्रम का प्रारंभ जबलपुर ब्वॉयज एवं जबलपुर ब्वॉयज बी के मध्य प्रदर्शनकारी मैच खेला गया।तत्पश्चात आमंत्रित अतिथियों का स्वागत,श्री लोक बहादुर,सचिव म. प्र.द्वारा किया गया,कार्यक्रम का संचालन डॉ.सुनील लखेरा द्वारा किया गया।कार्यक्रम का मुख्य आकर्षण जबलपुर के वरिष्ठ हॉकी खिलाड़ियों का सम्मान था जिन्होंने अपने कौशल एवं प्रदर्शन के बल पर जबलपुर का नाम देश विदेश में ऊंचा किया।इन सभी वरिष्ठ हॉकी खिलाड़ियों को माननीय सांसद श्री राकेश सिंह एवं श्री दिग्विजय सिंह सचिव, एवं नितिन ढीमोले द्वारा शाल एवं स्मृतिचिन्ह प्रदान कर सम्मानित किया गया,वे क्रमशः प्रो.अविनाश सिद्दू,श्री सुरेश मेहता, श्री न्यूटन डेनियल,श्री शिवदास वर्मा,श्री अरूण यादव, श्री राजेंद्र यादव, श्री महेंद्र यादव,कुलदीप सिंह बरार, श्री एल्विन सुशील, श्री गोरेलाल,सैय्यद गुलाम गौस, श्री सुरेश यादव,श्री रवि शुक्ला,श्री संजय दुबे,श्री अखिल वर्मा,श्री डी. एस.भारतीय,श्री तुलसीराम,श्री प्रदीप रावत,वरिष्ठ पत्रकार श्री कादिर खान अफरीदी थे।कार्यक्रम में विशेष सहयोग के लिए श्री प्रदीप सिंह रावत,जिला खेल अधिकारी,हॉकी संघ के विशेष सहयोगी कु.रैना यादव,श्री प्रदत्त यादव,श्री इमरान,श्री प्रवीण यादव,श्री प्रवीण पसेरिया,जाकिर अली, सुधी फाउंडेशन से श्रीमती आराध्या को मुख्यअतिथि द्वारा सम्मानित किया गया।प्रदर्शन करी मैच के विजेता एवं उपविजेता दलों को स्वामी विवेकानंद आइडियल ट्रेनिंग कॉलेज एवं विवेकानंद विजडम स्कूल द्वारा ट्रॉफी प्रदान की गई, कार्यक्रम के अंत में आभार श्री लोक बहादुर सचिव हॉकी मध्य प्रदेश द्वारा किया गया।मेजर ध्यानचंद की जयंती पर मनाये जाने वाले खेल दिवस के उपलक्ष्य पर जल संसाधन मंत्री श्री तुलसीराम सिलावट द्वारा आज प्रकाश हॉकी क्लब के खिलाड़ियों को खेल सामग्री वितरण किया गया। कार्यक्रम का आयोजन डेली कॉलेज मेन रोड़ पर किया गया। इस अवसर पर विधायक श्री महेंद्र हार्डिया एवं अन्य जनप्रतिनिधि भी उपस्थित रहे। मंत्री श्री सिलावट ने कहा कि इंदौर जिले के खिलाड़ी ना केवल देश एवं विश्व स्तर पर सफलता के नये किर्तिमान स्थापित कर रहे हैं। इसलिये हमारा भी दायित्व है कि इन सभी खिलाड़ियों को बेहतर से बेहतर सुविधा प्रदान की जाये, जिसके लिये शासन द्वारा विशेष प्रयास किये जा रहे है। उन्होंने कार्यक्रम में उपस्थित खिलाड़ियों और सभी कोच से मुलाकात की और उनके द्वारा अर्जित की गई सफलताओं के लिये शुभकामनाएं भी दी। तद्पश्चात मंत्री श्री सिलावट ने खिलाड़ियों को पुरस्कार भी वितरित किये। कार्यक्रम का संचालन देवकिनदं सिलावट व अशोक यादव जी ने किया | मुख्य रूप से उपस्थित रहे प्रकाशक्लब के सदस्य सरवर खान जी, भुपेन्दर कपुर जी, राकेश जी, संजय मालवीय जी, हरविंदर कौर, मयंक, अक्षय, बाबू, करन, निलेश,और भी बहुत से  हॉकी प्रेमी मौजूद थे |हॉकी का 'प्रकाश" फैलाने के लिए सिलावट और हार्डिया मिलकर करेंगे काम | प्रकाश क्लब में खेल दिवस पर एक लाख रुपये की सहायता राशि दी गई |कार्यक्रम के दौरान मंत्री सिलावट ने कहा कि हॉकी भारत का राष्ट्रीय खेल है। यहां सैकड़ों की संख्या में बच्चों को देखकर मुझे खुशी हुई। इस क्लब का अध्यक्ष होने के नाते यह मेरी जिम्मेदारी है कि बच्चों को बेहतर सुविधाएं मिले और मैं यकीन दिलाता हूं कि जल्द ही आपको अच्छी खबर दूंगा। अब मैं और विधायक हार्डिया मिलकर एक और एक ग्यारह हो गए हैं। हम दोनों भाई मिलकर इंदौर में हॉकी के इस सबसे पुराने क्लब का गौरव फिर लौटाएंगे। विधायक हार्डिया ने कहा- यहां इन बच्चों में भारत का भविष्य छिपा है। खिलाड़ियों को बड़ा मैदान और एस्ट्रो टर्फ जैसी अन्य सुविधाएं दिलाने का मैं भरोसा दिलाता हूं। कार्यक्रम के दौरान जरूरतमंद खिलाड़ियों के बीच एक लाख की राशि वितरित की गई, जो उनके खातों में जमा की जाएगी। 51 प्रतिभाशाली खिलाड़ियों को हॉकी स्टिक, गेंद, टीशर्ट सहित खेल सामग्री का वितरण किया गया। कार्यक्रम के दौरान एनआइएस कोच अशोक यादव, सरवर खान ने दादा ध्यानचंद के जीवन से जुड़े किस्से सुनाए। अतिथियों का स्वागत रामसिंह पारिया, राजा कालरा, अजय सिंह गोयल (ए-सेवन समूह), हरविंदर कौर, संदीप वर्मा, चंकी कुमावत, डॉ रफीक खान, हनीफ खान, आरके यादव, बंटी यादव, रमेश झीरवार, शैलेंद्र वर्मा, श्रीकांत वर्मा, हलीम खान,भूपेंद्र कपूर, बिन्नी बालानी ने किया। कार्यक्रम का संचालन सचिव देवकीनंदन सिलावट ने किया। आभार डॉ.  अनिष्का राजे सिलावट और प्रथमेश राजे सिलावट ने माना। 29 अगस्त,राष्ट्रीय खेल दिवस के अवसर पर हॉकी बैतूल द्वारा दादा ध्यानचंद की स्मृति में एक हॉकी मैच का आयोजन किया गया। इस अवसर पर हॉकी बैतूल के अध्यक्ष श्री अक्षय वर्मा जी, सचिव श्री जगेंद्र सिंह तोमर,श्री लल्ली मुकेश वर्मा, श्री मनप्रीत वालिया एवम अन्य उपस्थित थे। हॉकी बैतूल की तरफ से आप सभी को खेल दिवस की बधाईयां।
+           </div>
+            <a href="" class="show_hide" data-content="toggle-text" style="display:block;font-weight: bold;font-size: 14px;margin-top: 5px;margin-bottom: 10px;">Read More/अधिक पढ़ें</a>
+           <a href="gallery.php?gallery=gallery9&heading=राष्ट्रीय खेल दिवस एवं सम्मान समारोह 2021 ,दिनाँक :23/8/21&subheading=हॉकी म. प्र. के तत्वधान में आयोजित राष्ट्रीय खेल दिवस एवं जबलपुर के वरिष्ठ हॉकी खिलाड़ियों का सम्मान समारोह माननीय श्री राकेश सिंह सांसद जबलपुर के मुख्य आतिथ्य एवं श्री दिग्विजय सिंह, सचिव म. प्र.ओलंपिक संघ की अध्यक्षता, एवम् श्री नितिन ढीमोले, अध्यक्ष हॉकी म. प्र.के विशेष आतिथ्य में संपन्न हुआ।" class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+        <div class="section-title">   
+          <p style="font-size: 20px">Honour of Olympian medalist Mr Vivek Sagar Prasad in Itarsi Hoshangabad on 23/8/21</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5)">Honour rally of Shri Vivek Sagar ji by Itarsi Hockey Association, starting from Mandi Complex Itarsi, passing through Dhyanchand Square,various sports organizations.General Secretary of Hockey Madhya Pradesh, Shri Lok Bahadur Singh ji, Shri Kanhaiya Guruyani of Itarsi Hockey Association and various players and officials and social workers of Itarsi Hockey Association were present.</p>
+           <a href="gallery.php?gallery=gallery8&heading=Honour of Olympian medalist Mr Vivek Sagar Prasad in Itarsi Hoshangabad on 23/8/21&subheading=Honour rally of Shri Vivek Sagar ji by Itarsi Hockey Association, starting from Mandi Complex Itarsi, passing through Dhyanchand Square,various sports organizations.General Secretary of Hockey Madhya Pradesh, Shri Lok Bahadur Singh ji, Shri Kanhaiya Guruyani of Itarsi Hockey Association and various players and officials and social workers of Itarsi Hockey Association were present." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+<div class="section-title">   
+          <p style="font-size: 20px">Huge wave of celebration in India as men’s hockey team win first medal in 41 years</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5)">A wave of celebration has gripped India after the men’s hockey team made a roaring return to the podium after 41 years amid an overall tepid performance of the country at the Tokyo Olympics.</p>
+           <a href="gallery.php?gallery=gallery7&heading=Huge wave of celebration in India as men’s hockey team win first medal in 41 years&subheading= A wave of celebration has gripped India after the men’s hockey team made a roaring return to the podium after 41 years amid an overall tepid performance of the country at the Tokyo Olympics." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+
+        <div class="section-title">   
+          <p style="font-size: 20px">Tokyo Olympics 2020: India won the Olympic bronze medal</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5)">The Indian men's hockey team scripted history at Tokyo, claiming an Olympic medal after 41 years, following a thrilling 5-4 win over a plucky Germany in the bronze medal play-off.</p>
+           <a href="gallery.php?gallery=gallery6&heading=Tokyo Olympics 2021: India won the Olympic bronze medal&subheading= The Indian men's hockey team scripted history at Tokyo, claiming an Olympic medal after 41 years, following a thrilling 5-4 win over a plucky Germany in the bronze medal play-off." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+        
+         <div class="section-title">   
+
+          <p style="font-size: 20px">Inauguration of Hockey MP Official Website on 18.07.2021 </p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Inauguration was done during the Annual General Meeting of Madhya Pradesh Olympics association at Hotel Gulzar, Jabalpur by Honorable Mr.Kailsh Vijayvargiya,National General Secretary of Bharatiya Janata Party</p>
+           <a href="gallery.php?gallery=gallery5&heading=Inauguration of Hockey MP Official Website on 18.07.2021&subheading=Inaugration of Hockey Madhya Pradesh's official website(hockeymp.org) was done on 18.07.2021 during the Annual General Meeting of Madhya Pradesh Olympics association at Hotel Gulzar, Jabalpur by Honorable Mr.Kailsh Vijayvargiya,National General Secretary of Bharatiya Janata party with following others Mr. Mohan Yadav Higher Education Minister Madhya Pradesh Government,Mr.Vishnu Dutt Sharma President Madhya Pradesh,Bhartiye Janata Party,  Mr.Vishwas Sarang Cabinet Minister Madhya Pradesh Government,Mr. Ramesh Mandela , President of Madhya Pradesh Olympic association and MLA, Mr. Digvijaya Singh,General Secretary of Madhya Pradesh Olympics Association, Mr. Nitin Dhimole, President of  Hockey Madhya Pradesh and Mr. Lok Bahadur, General Secretary of Hockey Madhya Pradesh,Mr.Lalit Nayak, Treasurer of Hockey Madhya Pradesh and other representatives of all sports associations of the state were present." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+         <div class="section-title">   
+
+          <p style="font-size: 20px">Sub Junior Men Hockey MP team selection and Coaching Camp 2021 </p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Held at Ranital Stadium Jabalpur</p>
+           <a href="gallery.php?gallery=gallery4&heading=Sub Junior Men Hockey MP team selection and Coaching Camp 2021&subheading=Held at Ranital Stadium Jabalpur" class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+        <div class="section-title">   
+
+          <p style="font-size: 20px">Senior State Women Hockey Championship 2021,Damoh Madhya Pradesh</p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">The championship was successfully conducted in Damoh MP from from 26/02/21 to 03/03/21.</p>
+           <a href="gallery.php?gallery=gallery3&heading=Senior State Women Hockey Championship 2021,Damoh Madhya Pradesh&subheading=The championship was successfully conducted in Damoh MP from from 26/02/21 to 03/03/21." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+
+         <div class="section-title">   
+
+          <p style="font-size: 20px">Senior State Men Hockey Championship 2021,Itarsi Madhya Pradesh</p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">The championship was successfully conducted in Itarsi MP from 14 February to 21 February 2021.A total of 30 teams of Hockey Madhya Pradesh  have participated in the tournament.For the conduct of the championship there were 12 Umpires/ Technical officials were deputed.All the arrangements for the players and officials were very well managed by the organizing committee. 
+During the championship selection for the Senior Hockey Madhya Pradesh team have been done..For this selection, a selection committee was deputed by Hockey Madhya Pradesh. Championship was very well organized and managed by the organizing committee.</p>
+           <a href="gallery.php?gallery=gallery2&heading=Senior State Men Hockey Championship 2021,Itarsi Madhya Pradesh.&subheading=The championship was successfully conducted in Itarsi MP from 14 February to 21 February 2021." class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+
+         <div class="section-title">   
+          <p style="font-size: 20px">Selection trials of Sub Junior Women Hockey Madhya Pradesh</p>
+           <p style="font-size: 14px;color: rgba(255, 255, 255, 0.5)">Selection trials of Sub Junior Women Hockey Madhya Pradesh is held in Damoh from 5/2/21 to 7/2/21.Total of 80  players of various Districts of Madhya Pradesh has participated in above selection  trials in Damoh.</p>
+           <a href="gallery.php?gallery=gallery1&heading=Selection trials of Sub Junior Women Hockey Madhya Pradesh in Damoh MP&subheading=It is held in Damoh MP from 5/2/21 to 7/2/21" class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+
+        
+             
+      </div>
+
+      
+    </section><!-- End Gallery Section -->
+     <!-- ======= News Section ======= -->
+    <section id="newspaper" class="gallery" style="height:100vh;padding: 10px 0px !important">
+
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">   
+
+          <p style="font-size: 20px">Selection Trials of Junior Men Hockey Team of Madhya Pradesh from 19-21 September 2021</p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Held at Held at Betul,Jabalpur (M.P)</p>
+          <a href="assets/img/news4/gallery-1.jpg" data-gall="gallery-item" class="venobox btn btn-danger btn-sm">Click to View</a>
+        </div>
+          <div class="section-title">   
+
+          <p style="font-size: 20px">Hockey Madhya Pradesh reunion ceremony organized</p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Held at RB Cafe, Shaheed Smarak, Jabalpur</p>
+          <a href="reports/reunion_2021.jpg" data-gall="gallery-item" class="venobox btn btn-danger btn-sm">Click to View</a>
+        </div>
+           <div class="section-title">   
+
+          <p style="font-size: 20px">Whole country celebrates victory of Indian men's hockey team in Olympics 2020 after 41 years</p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Held at Ranital Stadium Jabalpur</p>
+           <a href="newspaper.php?news=news3&heading=Whole country celebrates victory of Indian men's hockey team in Olympics 2020 after 41 years&subheading=Whole country celebrates victory of Indian men's hockey team in Olympics 2020 after 41 years" class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+         <div class="section-title">   
+
+          <p style="font-size: 20px">Sub Junior Men Hockey MP team selection and Coaching Camp 2021 </p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Held at Ranital Stadium Jabalpur</p>
+           <a href="newspaper.php?news=news2&heading=Sub Junior Men Hockey MP team selection and Coaching Camp 2021&subheading=Held at Ranital Stadium Jabalpur" class="btn btn-danger btn-sm">Click to View</a>
+        </div>
+        <div class="section-title">   
+
+          <p style="font-size: 20px">Senior State Women Hockey Championship 2021,Damoh Madhya Pradesh</p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">The championship was successfully conducted in Damoh MP from from 26/02/21 to 03/03/21.</p>
+           <a href="newspaper.php?news=news1&heading=Senior State Women Hockey Championship 2021,Damoh Madhya Pradesh&subheading=The championship was successfully conducted in Damoh MP from from 26/02/21 to 03/03/21." class="btn btn-danger btn-sm">Click to Read</a>
+        </div>
+
+     
+             
+      </div>
+
+      
+    </section><!-- End Gallery Section -->
+
+       <section id="videos" class="gallery" style="height:100vh;padding: 10px 0px !important">
+
+      <div class="container" data-aos="fade-up">
+         <div class="section-title">   
+
+          <p style="font-size: 20px">Selection trials of Junior Men Hockey Madhya Pradesh team Sept'2021 </p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Organized in Betul from 19/9/2021 to 21/9/2021</p>
+         
+          <a href="https://youtu.be/2BUplAGD_Ok" class="venobox play-btn" data-vbtype="video" data-autoplay="true"><i class="fa fa-youtube-play" style="font-size:48px;color:red"></i></a>
+       
+        </div>
+         <div class="section-title">   
+
+          <p style="font-size: 20px">Sub Junior Men Hockey MP team selection and Coaching Camp 2021 </p>
+           <p style="font-size: 14px;text-align: justify; color: rgba(255, 255, 255, 0.5)">Held at Ranital Stadium Jabalpur</p>
+         
+          <a href="https://www.youtube.com/watch?v=TpQjqb8xHv0" class="venobox play-btn" data-vbtype="video" data-autoplay="true"><i class="fa fa-youtube-play" style="font-size:48px;color:red"></i></a>
+       
+        </div>
+       
+      </div>
+
+      
+    </section><!-- End Gallery Section -->
+
+    <!-- ======= Chefs Section ======= -->
+    <section id="executive" class="chefs" style="height: 100%">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Executive Board / Office Bearers</h2>
+          <p style="font-size: 1.5em">President</p>
+        </div>
+
+        <div class="row" >
+
+          <div class="col-lg-2 col-md-2">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/p_nd.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Nitin Dhimole</h4>
+                  <span>President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section-title" style="display:none">
+         
+          <p style="font-size: 1.5em">Vice President</p>
+        </div>
+              <div class="row">
+
+          <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/vp_z.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Ziauddin</h4>
+                  <span>Vice President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+ <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/vp_as.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Ajay Singh</h4>
+                  <span>Vice President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+         <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/vp_at.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Ajay Tandon</h4>
+                  <span>Vice President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+           <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/vp_dlg.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. D L Gaur</h4>
+                  <span>Vice President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/vp_vv.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Vijay Verma</h4>
+                  <span>Vice President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+               <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/vp_ask.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Arun Singh Kiledar</h4>
+                  <span>Vice President</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+                <div class="section-title">
+        
+          <p style="font-size: 1.5em">General Secretary</p>
+        </div>
+
+        <div class="row">
+
+        <div class="col-lg-2 col-md-2">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/gs_lb.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Lok Bahadur</h4>
+                  <span>General Secretary</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+         <div class="section-title" style="display:none">       
+          <p style="font-size: 1.5em">Joint Secretary</p>
+        </div>
+        <div class="row">
+
+         <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/js_dj.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Deepak James</h4>
+                  <span>Joint Secretary</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/js_jst.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Jagendra Singh Tomar</h4>
+                  <span>Joint Secretary</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <div class="section-title">       
+          <p style="font-size: 1.5em">Treasurer</p>
+        </div>
+        <div class="row">
+
+         <div class="col-lg-2 col-md-2">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/t_ln.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Lalit Nayak</h4>
+                  <span>Treasurer</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+       
+        </div>
+             <div class="section-title" style="display:none">       
+          <p style="font-size: 1.5em">Executive Member</p>
+        </div>
+        <div class="row">
+
+          <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_gdr.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. G D Rawat</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+           <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_kk.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr.Kailash Kol</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+           <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_mk.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Maqsood Khan</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+             <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_ka.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr. Kamar Ali</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+             <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_mhk.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mrs Mausam Hiran Khede</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_pm.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mrs Pooja Malviye</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+           <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_as.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr Ajay Singh Raghuvanshi</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_sc.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr Subhash Chand</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+           <div class="col-lg-2 col-md-2" style="display:none">
+            <div class="member" data-aos="zoom-in" data-aos-delay="100">
+              <img src="assets/img/bearers/em_bd.jpg" class="img-fluid" alt="" style="width: 100%;height: 50%">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Mr Brijesh Dubey</h4>
+                  <span>Executive Member</span>
+                </div>
+                <div class="social">
+                  <a href=""><i class="icofont-twitter"></i></a>
+                  <a href=""><i class="icofont-facebook"></i></a>
+                  <a href=""><i class="icofont-instagram"></i></a>
+                  <a href=""><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+              
+
+      </div>
+    </section><!-- End Chefs Section -->
+
+    <!-- ======= Contact Section ======= -->
+    <section id="contact" class="contact" style="height: 100%">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <p>Contact Us</p>
+        </div>
+      </div>
+
+      <div data-aos="fade-up">
+      <!--  <iframe style="border:0; width: 100%; height: 350px;" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d-74.0062269!3d40.7101282!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb89d1fe6bc499443!2sDowntown+Conference+Center!5e0!3m2!1smk!2sbg!4v1539943755621" frameborder="0" allowfullscreen></iframe> -->
+      </div>
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="row mt-5">
+
+          <div class="col-lg-4">
+            <div class="info">
+              <div class="address">
+                <i class="icofont-google-map"></i>
+                <h4>Location:</h4>
+                <p>ROOM NO.15, RAVISHANKAR SHUKLA STADIUM, WRIGHT TOWN, JABALPUR (M.P)</p>
+              </div>
+
+              <div class="open-hours">
+                <i class="icofont-clock-time icofont-rotate-90"></i>
+                <h4>Open Hours:</h4>
+                <p>
+                  Monday-Saturday:<br>
+                  11:00 AM - 07:00 PM
+                </p>
+              </div>
+
+              <div class="email">
+                <i class="icofont-envelope"></i>
+                <h4>Email:</h4>
+                <p>hockeymp@hockeyindia.org</p>
+              </div>
+
+              <div class="phone">
+                <i class="icofont-phone"></i>
+                <h4>Call:</h4>
+                <p>0761-2403096</p>
+
+            
+              
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-8 mt-5 mt-lg-0" style="display: none;">
+
+            <form action="#" method="post" role="form" class="php-email-form">
+              <div class="row">
+                <div class="col-md-6 form-group">
+                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 chars" />
+                  <div class="validate"></div>
+                </div>
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email" />
+                  <div class="validate"></div>
+                </div>
+              </div>
+              <div class="form-group mt-3">
+                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject" />
+                <div class="validate"></div>
+              </div>
+              <div class="form-group mt-3">
+                <textarea class="form-control" name="message" rows="8" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
+                <div class="validate"></div>
+              </div>
+              <div class="mb-3">
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Your message has been sent. Thank you!</div>
+              </div>
+              <div class="text-center"><button type="button">Send Message</button></div>
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Contact Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="footer-top" style="display: none">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-info">
+              <h3>Restaurantly</h3>
+              <p>
+                A108 Adam Street <br>
+                NY 535022, USA<br><br>
+                <strong>Phone:</strong> +1 5589 55488 55<br>
+                <strong>Email:</strong> info@example.com<br>
+              </p>
+              <div class="social-links mt-3">
+                <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+                <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+                <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
+                <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">About us</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Services</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Terms of service</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Web Design</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Web Development</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Product Management</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Marketing</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Graphic Design</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-6 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p>Tamen quem nulla quae legam multos aute sint culpa legam noster magna</p>
+            <form action="" method="post">
+              <input type="email" name="email"><input type="submit" value="Subscribe">
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>Hockey MP</span></strong>. All Rights Reserved
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/restaurantly-restaurant-template/ -->
+        Designed by <a href="#">Prashant Steele</a>
+      </div>
+    </div>
+  </footer><!-- End Footer -->
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top"><i class="bx bx-up-arrow-alt"></i></a>
+
+  <!-- Vendor JS Files -->
+  
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="launch-service-worker.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/venobox/venobox.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+$('a[href*="pdf"]').click(function(e) {
+    e.preventDefault(); // stop the existing link from firing
+    var documentUrl = $(this).attr("href"); // get the url of the pdf
+    window.open(documentUrl, '_blank'); // open the pdf in a new window/tab
+  });
+</script>
+  <script>
+  $(document).ready(function() {
+$('.show_hide').on("click", function (e) {
+        e.preventDefault();
+    });
+    $(".content").hide();
+    $(".show_hide").on("click", function () {
+        var txt = $(".content").is(':visible') ? 'Read More/अधिक पढ़ें' : 'Read Less/कम पढ़ें';
+        $(".show_hide").text(txt);
+        $(this).prev('.content').slideToggle(200);
+    });
+
+      $('#submit_btn').on('click', function(event) {
+
+        event.preventDefault();
+        var error = false;
+        $("span.error").remove();
+        var name    = $("#name").val();
+        var mobile  = $("#pwd").val();
+        var captcha = $("#captcha").val();
+
+        if(name == '') {
+          $('<span class="error">Please enter User.</span>').insertAfter("#name");
+          error = true;
+        }
+
+        if(mobile == '') {
+          $('<span class="error">Please enter password.</span>').insertAfter("#pwd");
+          error = true;
+        }
+
+        if(captcha == '') {
+          $('<span class="error">Please enter captcha!</span>').insertAfter("#captcha");
+          error = true;
+        } else {
+          $.post("captcha.php", {getcaptchastring : 'yes'}, function(data) {
+            if(captcha != data) {
+              $('<span class="error">Wrong captcha entered!</span>').insertAfter("#captcha");
+              error = true;
+            }
+          })
+          .done(function() {
+            if(error === false) {
+             // $('#validateForm').get(0).submit();
+             event.preventDefault();
+           //  alert("OK");
+           $.ajax({
+             url: '/path/to/file',
+             type: 'default GET (Other values: POST)',
+             dataType: 'default: Intelligent Guess (Other values: xml, json, script, or html)',
+             data: {param1: 'value1'},
+           })
+           .done(function() {
+             console.log("success");
+           })
+           .fail(function() {
+             console.log("error");
+           })
+           .always(function() {
+             console.log("complete");
+           });
+           
+            }
+          });
+        }
+        
+      });
+
+      $('.refresh').click(function() {
+        $('#captcha').val('');
+        $.post("captcha.php", function(data) {
+          var d = new Date();
+          $('span.captchabox img').attr('src', 'captcha.png?'+d.getTime());
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

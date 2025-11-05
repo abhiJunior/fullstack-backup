@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            font-family: gilroy;
+        }
+        body{
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: white;
+            color: black;
+            width: 250px;
+            height: auto;
+            margin-top: 40px;
+        }
+        .calender{
+            display: grid;
+            grid-template-columns: repeat(7,1fr);
+            margin: 5px;
+            
+        }
+        .container .buttons{
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 3px;
+        }
+        .container .buttons .button{
+            padding: 5px 10px;
+        }
+        .container .day{
+            display: grid;
+            grid-template-columns: repeat(7,1fr);
+            margin: 5px;
+        }
+        .container .today{
+            margin: 5px;
+        }
+        .calender .days:nth-child(7n+1) {
+            color: red;
+        }
+        .container .day .sun{
+            color: red;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="buttons">
+            <button class="prev button">prev</button>
+            <select name="" id="" class="month" >
+                
+            </select>
+            <select name="" id="" class="year"></select>
+            <button class="next button">next</button>
+        </div>
+        <div class="day">
+                <span class="sun">Sun</span>
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                
+
+            </div>
+        <div class="calender">
+            <!-- <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>5</span>
+            <span>6</span>
+            <span>7</span> -->
+        </div>
+        <button class="today">Today</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

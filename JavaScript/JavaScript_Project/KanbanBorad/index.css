@@ -1,0 +1,351 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    color: white;
+    background: #000;
+    font-family: gilroy;
+}
+
+:root{
+    --p1:crimson;
+    --p2:seagreen;
+    --p3:cadetblue;
+    --p4:rgb(236, 21, 204);
+}
+
+header{
+    width: 100%;
+    height: 80px;
+    background: white;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+.priorityBox{
+    height: 60px;
+    background-color: cadetblue;
+    display: flex;
+    border: 2px solid gray;
+    align-items: center;
+    gap: 10px;
+    margin-left: 2rem;
+}
+
+.priorityBox .box{
+    width: 50px;
+    height: 50px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
+.p1{
+    background: crimson;
+}
+
+.priorityBox .p1:hover{
+    background: crimson;
+    border: 4px solid gray;
+}
+
+.p2{
+    background: seagreen;
+}
+
+.priorityBox .p2:hover{
+    background: seagreen;
+    border: 4px solid gray;
+}
+
+.p3{
+    background-color: skyblue;
+}
+
+.priorityBox .p3:hover{
+    background-color: skyblue;
+    border: 4px solid gray;
+}
+
+.p4{
+    background: var(--p4);
+}
+
+.priorityBox .p4:hover{
+    background: var(--p4);
+    border: 4px solid gray;
+    
+}
+
+
+
+
+.button{
+    background-color:lightslategray;
+    margin-left: 40px;
+    border: none;
+    display: flex;
+    align-items: center;
+}
+
+.button .add{
+    font-size: xx-large;
+    color: white;
+    background-color: transparent;
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+}
+.button .add:hover{
+    background-color: green;
+}
+
+.button .delete{
+    font-size: xx-large;
+    color: white;
+    background-color: transparent;
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+}
+
+.button .delete:hover{
+    color: red;
+    background-color: brown;
+}
+
+.button .clear{
+    font-size: larger;
+    color: white;
+    background-color: transparent;
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+}
+
+.button .clear:hover{
+    background-color: aquamarine;
+}
+
+
+
+.heading{
+    width: 100%;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+section{
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+section .borad{
+    width: 50vw;
+    height: 60vh;
+    background: white;
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    transform: translate(-50%,0%);
+    box-sizing: border-box;
+    display: flex;
+    
+}
+
+.text-area{
+    width: calc(100% - 100px);
+    height: 100%;
+    
+}
+
+.text-area textarea{
+    width: 100%;
+    height: 100%;
+    color: black;
+    opacity: 0.6;
+    background-color: transparent;
+    border: none;
+    font-size: larger;
+    padding: 5px 10px;
+    box-sizing: border-box;
+    
+}
+
+.boradpriorityBox{
+    width: 100px;
+    height: 100%;
+    background-color: cadetblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.boradpriorityBox .box{
+    width: 50px;
+    height: 50px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
+
+.borad .boradpriorityBox .p1:hover{
+    border: 4px solid gray;
+}
+
+.borad .boradpriorityBox .p2:hover{
+    border: 4px solid gray;
+}
+
+.borad .boradpriorityBox .p3:hover{
+    border: 4px solid gray;
+}
+
+.borad .boradpriorityBox .p4:hover{
+    border: 4px solid gray;
+}
+
+.borad .boradpriorityBox{
+    position: relative;
+}
+
+.boradpriorityBox .close{
+    position: absolute;
+    color: white;
+    top: -10px;
+    right: -8px;
+    font-size: x-large;
+    border-radius: 50%;
+    background: crimson;
+    cursor: pointer;
+}
+
+.boradpriorityBox .close:hover{
+    color: red;
+    background-color: white;
+}
+
+.borad.hide{
+    display: none;
+}
+
+.boradpriorityBox .selected{
+    border: 2px solid white;
+}
+
+.ticket-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.ticket-container{
+    min-width: 200px;
+    min-height: 200px;
+    margin: 8px;
+    background: lightskyblue;
+    position: relative;
+    box-shadow: 5px 5px 10px 3px rgba(137, 134, 134, 0.3);
+    
+
+}
+
+.ticket-section .ticket-container [data-priority = "p1"].ticket-priority{
+    width: 100%;
+    height: 15px;
+    background: var(--p1);
+}
+
+.ticket-section .ticket-container  [data-priority = "p2"].ticket-priority{
+    width: 100%;
+    height: 15px;
+    background: var(--p2);
+}
+
+.ticket-section .ticket-container [data-priority = "p3"].ticket-priority{
+    width: 100%;
+    height: 15px;
+    background: var(--p3);
+}
+
+.ticket-section .ticket-container [data-priority = "p4"].ticket-priority{
+    width: 100%;
+    height: 15px;
+    background: var(--p4);
+}
+
+.ticket-section .ticket-container .ticket-id{
+    width: 100%;
+    height: 20px;
+    background-color: gray;
+    text-align: center;
+}
+
+.ticket-section .ticket-container .ticket-text-area{
+    width: 100%;
+    height: calc(100% - 35px);
+    
+}
+.ticket-section .ticket-container .ticket-text-area textarea{
+    width: 100%;
+    padding: 2px 3px;
+    height: 100%;
+    background-color: transparent;
+    outline: none;
+    resize: none;
+    border: none;
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    box-sizing: border-box;
+}
+
+.ticket-container .ticket-lock{
+    position:absolute;
+    bottom: 2px;
+    right: 2px;
+    cursor: pointer;
+    color: rgb(5, 119, 119);
+}
+
+.ticket-container .ticket-lock.locked .fa-solid.fa-lock{
+    display: block;
+}
+
+.ticket-container .ticket-lock.locked .fa-solid.fa-lock-open{
+    display: none;
+}
+
+.ticket-container .ticket-lock  .fa-solid.fa-lock-open{
+    display: block;
+}
+
+.ticket-container .ticket-lock  .fa-solid.fa-lock{
+    display: none;
+}
+
+
+.ticket-container .ticket-undo{
+    position:absolute;
+    bottom: 2px;
+    left: 2px;
+    cursor: pointer;
+    color: rgb(5, 119, 119);
+}
+
+.ticket-section .ticket-container .ticket-undo{
+    display: none;
+}
+
+.ticket-section.undo .ticket-container .ticket-undo{
+    display: block;
+}
+
+

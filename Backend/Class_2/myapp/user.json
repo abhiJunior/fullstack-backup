@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "age": 25,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "Meera Patel",
+    "email": "meera.patel@example.com",
+    "age": 28,
+    "isActive": false
+  },
+  {
+    "id": 3,
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "age": 22,
+    "isActive": true
+  },
+  {
+    "id": 4,
+    "name": "Simran Kaur",
+    "email": "simran.kaur@example.com",
+    "age": 30,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "name": "Vikram Joshi",
+    "email": "vikram.joshi@example.com",
+    "age": 27,
+    "isActive": false
+  },
+  {
+    "id": 94.89678085248654,
+    "name": "Abhishek Kumar",
+    "phone": "8826511494",
+    "email": "mr.abhikush@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 626.7360154490372,
+    "name": "Game of thrones",
+    "phone": "8826511494",
+    "email": "gameofthrones@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 77.09237615397146,
+    "name": "Danarys Taryagren",
+    "phone": "8826511494",
+    "email": "motherofdragon@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 947.9803751061311,
+    "name": "Arrya Stark",
+    "phone": "8826511494",
+    "email": "Nottoday@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 717.6489240260147,
+    "name": "Tryion Lannister",
+    "phone": "8826511494",
+    "email": "Alannisteralwayspayhisdebt@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 284.4419928742903,
+    "name": "cresie",
+    "phone": "8826511494",
+    "email": "evilwoman@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 680.9344401913777,
+    "name": "Ser Jaime Lannister",
+    "phone": "8826511494",
+    "email": "theoathkeeper@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 513.9289270885076,
+    "name": "Sansa Stark",
+    "phone": "8826511494",
+    "email": "ladyofwinterfell@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 542.0160743401469,
+    "name": "jon snow",
+    "phone": "8826511494",
+    "email": "bastard@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 340.40334399166096,
+    "name": "Ageon Taryargeon",
+    "phone": "8826511494",
+    "email": "Trueheirofironthrone@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 722.032100665889,
+    "name": "Brandon Stark",
+    "phone": "8826511494",
+    "email": "Athreeeyeraven@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 393.6471928074614,
+    "name": "Ser Bernere of tarth",
+    "phone": "8826511494",
+    "email": "oathkeeperandfirstknightwoman@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 448.1075699343071,
+    "name": "Winterfell",
+    "phone": "8826511494",
+    "email": "HouseofStark@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 691.5669320909543,
+    "name": "Kings Landing",
+    "phone": "8826511494",
+    "email": "Capitalofsevenkingdom@gmail.com",
+    "password": "1234567"
+  },
+  {
+    "id": 571.3012914401196,
+    "name": "Bran stark",
+    "phone": "8826511494",
+    "email": "fromtodaytountilyourlastdayprotecterofrealem@gmail.com",
+    "password": "1234567"
+  }
+]

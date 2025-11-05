@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/short-unique-id@latest/dist/short-unique-id.min.js"></script>
+    
+    
+
+
+</head>
+<body>
+    <header>
+        <div class="priorityBox">
+            <div class="box p1" data-id = "p1">
+
+            </div>
+
+            <div class="box p2" data-id = "p2">
+                
+            </div>
+
+            <div class="box p3" data-id = "p3">
+                
+            </div>
+
+            <div class="box p4" data-id = "p4">
+                
+            </div>
+
+        </div>
+        <div class="button">
+            <button class="add"><i class="fa-regular fa-plus"></i></button>
+            <button class="delete"><i class="fa-solid fa-xmark"></i></button>
+            <button class="clear"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+        </div>
+    </header>
+    <main>
+        <div class="heading">
+            <h1>Kanban Board</h1>
+        </div>
+        
+        <section>
+            <div class="borad hide">
+                <div class="text-area">
+                    <textarea name="text" id="1" placeholder="Enter Your Task">
+
+                    </textarea>
+                </div>
+                <div class="boradpriorityBox">
+                    <div class="close"><i class="fa-solid fa-xmark"></i></div>
+                    <div class="box p1">
+
+                    </div>
+
+                    <div class="box p2">
+
+                    </div>
+
+                    <div class="box p3">
+
+                    </div>
+
+                    <div class="box p4 selected">
+
+                    </div>
+                 
+
+                </div>
+                
+
+            </div>
+
+            <div class="ticket-section ">
+                
+
+            </div>
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
